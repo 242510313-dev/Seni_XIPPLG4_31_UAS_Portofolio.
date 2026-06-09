@@ -495,61 +495,7 @@ duration-500"
 
         </div>
 
-        <!-- Form Kirim Pesan -->
-        <div class="bg-white rounded-3xl shadow-lg p-8">
-
-            <div class="flex items-center gap-2 mb-6">
-                <div class="w-1 h-6 bg-[#b08968] rounded-full"></div>
-
-                <h3 class="text-lg font-bold text-[#3e3025]">
-                    Kirim Pesan
-                </h3>
-            </div>
-
-            <form action="#" method="POST" class="space-y-5">
-
-                <div>
-                    <label class="block text-[#5c4b3b] mb-2">
-                        Nama
-                    </label>
-
-                    <input
-                        type="text"
-                        placeholder="Masukkan nama Anda"
-                        class="w-full border border-[#e8d5c4] rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#b08968]"
-                    >
-                </div>
-
-                <div>
-                    <label class="block text-[#5c4b3b] mb-2">
-                        Email
-                    </label>
-
-                    <input
-                        type="email"
-                        placeholder="Masukkan email Anda"
-                        class="w-full border border-[#e8d5c4] rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#b08968]"
-                    >
-                </div>
-
-                <div>
-                    <label class="block text-[#5c4b3b] mb-2">
-                        Pesan
-                    </label>
-
-                    <textarea
-                        rows="5"
-                        placeholder="Tulis pesan Anda..."
-                        class="w-full border border-[#e8d5c4] rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#b08968]"
-                    ></textarea>
-                </div>
-
-                <button
-                    type="submit"
-                    class="bg-[#b08968] text-white px-8 py-3 rounded-xl hover:bg-[#9c7556] transition">
-                    Kirim Pesan
-                </button>
-
+        
             </form>
 
         </div>
